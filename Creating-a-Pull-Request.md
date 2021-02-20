@@ -1,4 +1,4 @@
-A Pull Request (PR) is a way to merge code from one branch into another through a review process. For example, if you develop code in a feature branch that needs to be merged into the production branch (i.e. main branch), you will need to submit a PR and the repo administrator will review the code prior to acceptance into the main branch. This is the approach we will take to ensure the main branches (and other deployment branches) are maintained at a high standard.
+A Pull Request (PR) is a way to merge code from one branch into another through a formal review process. For example, if you develop code in a feature branch that needs to be merged into the production branch (i.e. main branch), you will need to submit a PR and the repo administrator will review the code prior to acceptance into the main branch. This is the approach we will take to ensure the main branches (and other deployment branches) are maintained at a high standard.
 
 Follow these steps to submit a Pull Request:
 
